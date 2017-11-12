@@ -10,4 +10,6 @@ The rules of xE# are shown below:
 
 4. @b#p = @(@b#(p-1))
 
-This calculator also provides the letters A, B, C, and D to change the the first rule, from 10^n to 10*n for B or D, n^10 for C, and n+1 for A. all other rules are the same.
+This calculator also provides the letters A, B, C, and D to change the the first rule, from 10^n to 10*n for B or D, n^10 for C, and n+1 for A. All other rules are the same.
+
+You can also use nonintegers, in which case it will interpolate between the nearest integer cases. (Note that B and D have different interpolations.)
